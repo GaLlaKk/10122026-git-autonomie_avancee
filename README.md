@@ -1,5 +1,8 @@
 - Toast
 - Avocat
+- Concombre
 - Clémentine
 - Oiseau
 - Risoto
+- Sandwich
+- Chaussette
